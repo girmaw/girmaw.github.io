@@ -18,11 +18,12 @@ Last updated: **7 December 2026**.
 
 ## Video and Television
 
+- **BBC News Amharic (24 July 2026):** [Video interview on AI's opportunities and risks (Amharic)](https://www.youtube.com/watch?v=N2A9fMJP9Ss). Discussion of responsible AI use, African priorities and the UN Independent International Scientific Panel on AI. [Full written interview in Amharic](https://www.bbc.com/amharic/articles/c15y582z580o).
 - **Citizen TV Kenya (5 June 2026):** [Kenya pushes data and technology to transform agriculture sector](https://www.youtube.com/watch?v=XJlM6C_PMJY). Television coverage of the ADAPT-Kenya launch and the use of data and technology in agriculture.
 - **KBC Business, Kenya Broadcasting Corporation (5 June 2026):** [Smallholder farmers tipped on how to use AI to improve productivity](https://www.youtube.com/watch?v=Ng0WwrHXcVE). Coverage of ADAPT-Kenya, satellite imagery and AI for agricultural decision-making.
 - **BBC News Swahili, Dira ya Dunia (26 March 2026):** Feature on using AI to identify individual Masai giraffes and support conservation. [Watch the segment](https://www.youtube.com/watch?v=C5hUSK4CbKs&t=1260s), starting at approximately **21:00**.
 
-The BBC segment links and approximate timestamps are also documented in [my coverage post](https://www.linkedin.com/posts/girmaw-abebe-tadesse_ai-aiforgood-conservation-ugcPost-7460292279094751240-BGC6). The Kenyan television reports are collected in [my ADAPT-Kenya media post](https://www.linkedin.com/posts/girmaw-abebe-tadesse_aiforgood-africaai-foodsecurity-activity-7469655715742310400-wtl4).
+The BBC giraffe-conservation links and approximate timestamps are also documented in [my coverage post](https://www.linkedin.com/posts/girmaw-abebe-tadesse_ai-aiforgood-conservation-ugcPost-7460292279094751240-BGC6). The Kenyan television reports are collected in [my ADAPT-Kenya media post](https://www.linkedin.com/posts/girmaw-abebe-tadesse_aiforgood-africaai-foodsecurity-activity-7469655715742310400-wtl4).
 
 ## Opinion and Commentary
 
@@ -36,6 +37,7 @@ The BBC segment links and approximate timestamps are also documented in [my cove
 
 - **UN Information Service, Nairobi (16 October 2026):** [Africa must shape AI around its own problems, not just adopt it, says UN AI panel member](https://www.un.org/en/unis-nairobi/africa-must-shape-ai-around-its-own-problems-not-just-adopt-it-says-un-ai-panel-member). Interview coverage on locally relevant AI, collaboration and African participation in shaping the technology.
 - **UN News (24-25 September 2026):** [Africa needs its own AI solutions, not borrowed ones, says expert](https://news.un.org/en/story/2026/09/1168440). Interview published in [English on 25 September](https://news.un.org/en/story/2026/09/1168440) and [Kiswahili on 24 September](https://news.un.org/sw/story/2026/09/1193300). The English article was also carried by [eTrade for all](https://etradeforall.org/news/africa-needs-its-own-ai-solutions-not-borrowed-ones-says-expert) and [Global Issues](https://www.globalissues.org/news/2026/09/25/44171); these are republications of the same interview.
+- **BBC News Amharic (24 July 2026):** [Interview on AI, responsible use and Africa's priorities (Amharic)](https://www.bbc.com/amharic/articles/c15y582z580o). The written interview accompanying the [BBC Amharic video](https://www.youtube.com/watch?v=N2A9fMJP9Ss) listed above, rather than a separate engagement.
 
 ## Press Coverage
 
@@ -45,7 +47,19 @@ This section contains reporting about my work and appointments, rather than inte
 
 ## Recorded Discussions
 
-- **Microsoft Research (23 April 2025):** [AI for Africa's Future: Innovation, Equity, and Impact](https://www.microsoft.com/en-us/research/video/ai-for-africas-future-innovation-equity-and-impact/). Moderator of the panel discussion at the Microsoft Research Africa and AI for Good grand seminar.
-- **Microsoft Research (18 April 2024):** [AI For All: Embracing Equity for All](https://www.microsoft.com/en-us/research/video/ai-for-all-embracing-equity-for-all/). Moderator of the panel discussion on equity in AI.
+Dates in this section refer to the recording's publication or broadcast; event dates are noted separately where available.
 
-Conference talks and keynotes are listed on the [Talks page]({{ site.baseurl }}/talks/).
+- **IAAI, Transforming Agriculture with AI (9 September 2026):** [From Field to Model: Adoption, Usability & Farmer Trust](https://www.youtube.com/watch?v=PPOGl4-keYk). Panelist in the fourth IAAI Monthly Dialogue, held on **27 August 2026**, discussing co-development of agricultural AI with stakeholders and adoption by farmers. [Event details](https://agx.community/event/from-field-to-model-adoption-usability-farmer-trust/).
+- **ITU AI for Good Global Summit (21 August 2026):** [How AI can strengthen food systems and food security?](https://www.youtube.com/watch?v=yOyo-Th8MRY). Discussion participant at the 2026 summit in Geneva, addressing AI for agriculture, early warning and food security.
+- **Microsoft Research (7 May 2026):** [Language & Voice AI for Africa: From Data to Deployment and Impact](https://www.youtube.com/watch?v=vH4n51368Zs). Moderator of the panel at the grand seminar held on **30 April 2026**, covering African language and voice AI, evaluation and deployment. [Event details](https://www.microsoft.com/en-us/research/video/language-voice-ai-for-africa-from-data-to-deployment-and-impact/).
+- **Deep Learning Indaba (16 December 2025):** [Workshop: Centring Data in African AI](https://www.youtube.com/watch?v=xuG6aUXcBHw&t=3949s). Keynote speaker at the 2025 workshop. My keynote begins at **1:05:49** in the full workshop recording.
+- **Microsoft Research (29 April 2025):** [AI for Africa's Future: Innovation, Equity, and Impact](https://www.youtube.com/watch?v=EWr5MOHqXBQ). Moderator of the panel at the Microsoft Research Africa and AI for Good grand seminar held on **23 April 2025**. [Event details](https://www.microsoft.com/en-us/research/video/ai-for-africas-future-innovation-equity-and-impact/).
+- **Microsoft ADC (27 January 2025):** [Sema Na ADC - A Conversation on AI For Good Lab](https://www.youtube.com/watch?v=8uK1Y4wAZaA). Conversation with Catherine Muraga about the AI for Good Lab's work in Africa, including food and water insecurity, population dynamics and disaster preparedness.
+- **van der Schaar Lab, Inspiration Exchange (4 December 2024):** [AI Model Evaluations and Deployments](https://www.youtube.com/watch?v=YgAclhlWK38). Roundtable participant in session 41, held on **3 December 2024**, on AI safety, model evaluation and deployment-time adaptation. [Watch the roundtable from 28:24](https://www.youtube.com/watch?v=YgAclhlWK38&t=1704s). [Series and session details](https://www.vanderschaar-lab.com/engagement-sessions/inspiration-exchange/).
+- **African Computer Vision Summer School (24 August 2024):** [Theory-to-Practice: AI for Critical Challenges in Africa and Beyond](https://www.youtube.com/watch?v=D0yQ7fLot5s). Keynote at the first ACVSS, held in **July 2024 in Nairobi, Kenya**.
+- **University of Surrey (1 July 2024):** [Key AI-for-Good Practices to Enhance Sustainability of AI](https://www.youtube.com/watch?v=QJ__BxYmacQ). Invited keynote at the **16 May 2024** workshop, AI and Sustainability: Our People-Centred Approach. Recording published by workshop co-organizer Arshdeep Singh. [Event details](https://www.ias.surrey.ac.uk/event/workshop-on-sustainable-ai/).
+- **Microsoft Research (29 April 2024):** [AI For All: Embracing Equity for All](https://www.youtube.com/watch?v=YEMJkj1-Ioc). Moderator of the panel discussion on equity in AI at the **18 April 2024** grand seminar. [Event details](https://www.microsoft.com/en-us/research/video/ai-for-all-embracing-equity-for-all/).
+- **ITU AI for Good Discovery (15 November 2022):** [Systematic deviations in data and model outputs in healthcare](https://www.youtube.com/watch?v=K85eGQTospA). Webinar speaker on data-centric methods for identifying systematic deviations and evaluating machine learning models in healthcare.
+- **NeurIPS AI for Social Good Workshop / Mila (13 February 2019):** [AI for a reliable water supply in rural areas](https://www.youtube.com/watch?v=WwZ2iQnww2o). Presentation at the **NeurIPS 2018** workshop. Recording published by Mila.
+
+A broader list of conference talks and keynotes is available on the [Talks page]({{ site.baseurl }}/talks/).
