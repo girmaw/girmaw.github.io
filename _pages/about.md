@@ -10,6 +10,25 @@ redirect_from:
 
 I am a **Principal Research Scientist and Manager** at [Microsoft AI for Good Research Lab](https://www.microsoft.com/en-us/research/group/ai-for-good-research-lab/), where I lead a team developing AI solutions for critical global challenges across agriculture, healthcare, biodiversity, and environmental sustainability. My research focuses on geospatial machine learning, trustworthy AI, computer vision, and deep learning — with a particular emphasis on applications that create measurable social impact in underserved communities.
 
+## Recent Activities
+
+### Appointments and Fellowships
+
+- **Member, UN Independent International Scientific Panel on Artificial Intelligence (2026-present).** I serve in a personal capacity on the Panel, which assesses AI's opportunities, risks and impacts to inform international deliberations. [Panel members](https://www.un.org/independent-international-scientific-panel-ai/en/panel-members).
+- **Member, AIM Global Advisory Board, UNIDO (2026-present).** I serve in a personal capacity on the advisory board of the Global Alliance on Artificial Intelligence for Industry and Manufacturing, providing independent strategic advice on responsible AI for inclusive and sustainable industrial development. [About AIM Global](https://aim.unido.org/).
+- **Van Leer Fellow (2026/27 cohort).** My fellowship explores how AI-enabled systems can become trusted partners in public decision-making within communities and institutions facing social and developmental challenges. [Fellow profile](https://vanleerfoundation.org/fellows/girmaw-abebe-tadesse/) and [fellowship cohort](https://vanleerfoundation.org/van-leer-fellowship/).
+- **Member, AI for Agriculture Technical Panel, AIM for Scale (2026-present).** The panel brings together researchers and practitioners to identify where AI can benefit farmers and how to scale its use responsibly. [Technical panel](https://aimforscale.org/innovation-packages/ai-for-agriculture/).
+
+### UN Scientific Panel: Reports and Thematic Briefs
+
+The Panel has published the following reports and briefs. These are collective Panel publications, rather than individual publications or statements on behalf of my employer.
+
+- **22 November 2026:** [AI Capacity-Building](https://www.un.org/independent-international-scientific-panel-ai/sites/default/files/2026-11/Thematic%20Brief_AI%20Capacity-Building_22%20Nov%202026.pdf), Thematic Brief 2.
+- **21 September 2026:** [AI Agents, Misalignment and the Risk of Losing Human Control: Evidence from the OpenAI-Hugging Face Incident](https://www.un.org/independent-international-scientific-panel-ai/en/thematic-briefs/ai-agents-misalignment-risks), Thematic Brief 1.
+- **1 July 2026:** [Preliminary Report: Evidence-based assessment of opportunities, risks and impacts of AI](https://www.un.org/independent-international-scientific-panel-ai/en/preliminary-report).
+
+Interviews, broadcasts and opinion articles are collected on the [Media page]({{ site.baseurl }}/media/).
+
 ## Research Focus
 
 My current work centers on leveraging satellite imagery and machine learning to address food security, land-use mapping, environmental monitoring, and public health challenges, primarily in the Global South. Key areas include:

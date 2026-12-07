@@ -5,6 +5,13 @@ permalink: /honours/
 author_profile: true
 ---
 
+## Appointments & Fellowships
+
+- **Member, UN Independent International Scientific Panel on Artificial Intelligence** - Personal capacity (2026-present). [Panel members](https://www.un.org/independent-international-scientific-panel-ai/en/panel-members).
+- **Member, AIM Global Advisory Board** - United Nations Industrial Development Organization (UNIDO), personal capacity (2026-present). [AIM Global](https://aim.unido.org/).
+- **Van Leer Fellow** - Van Leer Foundation, 2026/27 cohort. [Fellow profile](https://vanleerfoundation.org/fellows/girmaw-abebe-tadesse/) and [cohort](https://vanleerfoundation.org/van-leer-fellowship/).
+- **Member, AI for Agriculture Technical Panel** - AIM for Scale (2026-present). [Technical panel](https://aimforscale.org/innovation-packages/ai-for-agriculture/).
+
 ## Awards & Recognition
 
 - **Best Research Paper Award** — Sustainability Transition with AI Workshop, IJCAI 2024, Jeju, South Korea (2024)
