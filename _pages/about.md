@@ -22,7 +22,7 @@ redirect_from:
       <li><a href="https://www.linkedin.com/in/girmaw-abebe-tadesse/"><i class="fab fa-linkedin profile-logo profile-logo--linkedin" aria-hidden="true"></i>LinkedIn</a></li>
     </ul>
   </div>
-  <img class="profile-hero__portrait" src="{{ site.baseurl }}/images/profile-home.jpg" width="640" height="640" alt="Girmaw Abebe Tadesse" fetchpriority="high">
+  <img class="profile-hero__portrait" src="{{ site.baseurl }}/images/headshot-girmaw.jpg" width="471" height="471" alt="Girmaw Abebe Tadesse" fetchpriority="high">
 </section>
 
 <p class="profile-panel"><img class="profile-logo--un" src="{{ site.baseurl }}/images/un-logo.svg" width="402" height="127" alt="" decoding="async"> I also serve, in a personal capacity, on the <a href="https://www.un.org/independent-international-scientific-panel-ai/en/panel-members">UN Independent International Scientific Panel on Artificial Intelligence</a>. <a href="#professional-service">Leadership and service</a></p>
@@ -31,9 +31,9 @@ redirect_from:
   <ul>
     <li><a href="#research-focus">Research</a></li>
     <li><a href="#selected-projects">Projects</a></li>
-    <li><a href="#selected-publications">Publications</a></li>
     <li><a href="#professional-service">Leadership &amp; service</a></li>
     <li><a href="#talks-and-media">Talks &amp; media</a></li>
+    <li><a href="#selected-publications">Publications</a></li>
     <li><a href="#background">Background</a></li>
     <li><a href="#contact">Contact</a></li>
   </ul>
@@ -53,15 +53,6 @@ My research combines geospatial machine learning, computer vision and data-centr
     <a href="{{ site.baseurl }}/projects/">Project details, figures and collaborators</a>
   </div>
   {% include project-cards.html %}
-</section>
-
-<section class="profile-section" id="selected-publications">
-  <div class="profile-section__heading">
-    <h2>Selected publications</h2>
-    <a href="{{ site.baseurl }}/publications/">Browse publications</a>
-  </div>
-  <p class="profile-note"><strong>For my up-to-date publication list, visit <a href="https://scholar.google.com/citations?user=ZWfuPHUAAAAJ&amp;hl=en&amp;sortby=pubdate">Google Scholar</a>.</strong> The selection below was refreshed from that profile on 8 December 2026.</p>
-  {% include selected-publications.html %}
 </section>
 
 <section class="profile-section" id="professional-service" markdown="1">
@@ -124,6 +115,15 @@ These are collective Panel publications, rather than individual publications or 
 
 Browse [talks and presentations]({{ site.baseurl }}/talks/), or explore [interviews, commentary and press coverage]({{ site.baseurl }}/media/) and the [recordings archive]({{ site.baseurl }}/media/#recorded-discussions).
 
+</section>
+
+<section class="profile-section" id="selected-publications">
+  <div class="profile-section__heading">
+    <h2>Selected publications</h2>
+    <a href="{{ site.baseurl }}/publications/">Browse publications</a>
+  </div>
+  <p class="profile-note"><strong>For my up-to-date publication list, visit <a href="https://scholar.google.com/citations?user=ZWfuPHUAAAAJ&amp;hl=en&amp;sortby=pubdate">Google Scholar</a>.</strong> The selection below was refreshed from that profile on 8 December 2026.</p>
+  {% include selected-publications.html %}
 </section>
 
 <section class="profile-section" id="background" markdown="1">
