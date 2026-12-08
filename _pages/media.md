@@ -137,12 +137,6 @@ This section contains articles I authored or co-authored. The three expanded ent
 
 </details>
 
-**Reported placements without confirmed working article URLs:** Aptantech; The Business Watch, under the title "Is AI the catalyst we need to address climate-related disaster?"
-
-**Print coverage:** Business Daily, **26 August 2024**, and The Standard, **27 August 2024**. These print dates are distinct from the online publication date above. The inventory does not provide public URLs for these print placements.
-
-The three groups follow the media coverage inventory compiled on **7 December 2026**. Article labels are shortened in some rows. Publisher subscriptions may be required; monitoring clips that may require authorised access are not linked here. The separate November 2025 Project Gecko press-release campaign is excluded from these opinion groups. Coverage placements, including repeated broadcasts and print appearances, are not counts of unique outlets or verified readership.
-
 ### Other Opinion and Commentary
 
 - **Nature Africa (25 August 2026):** [The hardest part of AI is not the algorithm](https://www.nature.com/articles/d44148-026-00250-5). Co-authored commentary on the infrastructure, knowledge and people needed to put AI into practice in Africa.
