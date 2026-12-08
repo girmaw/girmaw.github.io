@@ -2,7 +2,7 @@
 layout: profile
 permalink: /
 title: "About"
-excerpt: "Girmaw Abebe Tadesse: AI research, collaborative projects and public decision-making, with a focus on Africa and the Global South."
+excerpt: "Girmaw Abebe Tadesse: building AI solutions and partnerships for practical decision-making in Africa and the Global South."
 author_profile: false
 home: true
 redirect_from:
@@ -13,10 +13,10 @@ redirect_from:
 <section class="profile-hero" aria-labelledby="profile-name">
   <div>
     <h1 id="profile-name">Girmaw Abebe Tadesse</h1>
-    <p class="profile-tagline">Connecting AI research with public decision-making.</p>
-    <p>I am a <strong>Principal Research Scientist and Manager</strong> at <a href="https://www.microsoft.com/en-us/research/group/ai-for-good-research-lab/">Microsoft AI for Good Lab</a>, based in Nairobi, Kenya. I lead research on AI for agriculture, food security, public health and environmental sustainability.</p>
-    <p>I work with governments, academic researchers and nonprofit partners to develop and evaluate AI tools for practical decisions. My work has a particular focus on Africa and the Global South, and on the data, institutions and local expertise needed to put research into use.</p>
-    <ul class="profile-links" aria-label="Research and professional profiles">
+    <p class="profile-tagline">Connecting AI solutions with impactful decision-making.</p>
+    <p>I am a <strong>Principal Research Scientist and Manager</strong> at <a href="https://www.microsoft.com/en-us/research/group/ai-for-good-research-lab/">Microsoft AI for Good Lab</a>, based in Nairobi, Kenya. I lead a team building and evaluating AI tools for agriculture, food security, public health and environmental sustainability.</p>
+    <p>Through partnerships with governments, universities and nonprofit organizations, I develop solutions around local priorities and expertise. My work focuses on Africa and the Global South.</p>
+    <ul class="profile-links" aria-label="Professional profiles">
       <li><a href="https://www.microsoft.com/en-us/research/people/gtadesse/"><svg class="profile-logo profile-logo--microsoft" viewBox="0 0 23 23" aria-hidden="true" focusable="false"><path fill="#f25022" d="M0 0h11v11H0z"/><path fill="#7fba00" d="M12 0h11v11H12z"/><path fill="#00a4ef" d="M0 12h11v11H0z"/><path fill="#ffb900" d="M12 12h11v11H12z"/></svg>Microsoft Research</a></li>
       <li><a href="https://scholar.google.com/citations?user=ZWfuPHUAAAAJ&amp;hl=en"><i class="ai ai-google-scholar profile-logo profile-logo--scholar" aria-hidden="true"></i>Google Scholar</a></li>
       <li><a href="https://www.linkedin.com/in/girmaw-abebe-tadesse/"><i class="fab fa-linkedin profile-logo profile-logo--linkedin" aria-hidden="true"></i>LinkedIn</a></li>
@@ -29,7 +29,7 @@ redirect_from:
 
 <nav class="profile-sections" aria-label="On this page">
   <ul>
-    <li><a href="#research-focus">Research</a></li>
+    <li><a href="#research-focus">Solutions</a></li>
     <li><a href="#selected-projects">Projects</a></li>
     <li><a href="#professional-service">Leadership &amp; service</a></li>
     <li><a href="#talks-and-media">Talks &amp; media</a></li>
@@ -41,9 +41,9 @@ redirect_from:
 
 <section class="profile-section" id="research-focus" markdown="1">
 
-## Research
+## Building AI solutions
 
-My research combines geospatial machine learning, computer vision and data-centric AI. I study how to build useful models where labeled data are limited, how to assess reliability when conditions change, and how to integrate domain expertise into model development. Applications include crop and land-use mapping, malnutrition forecasting and cultural heritage monitoring.
+I build geospatial AI tools and decision-support systems that turn satellite imagery and other data into maps, forecasts and analytical workflows. My work spans crop monitoring, malnutrition forecasting, disaster analysis and cultural heritage monitoring. I work with partners to define useful outputs and evaluate reliability when data or conditions change.
 
 </section>
 
@@ -61,7 +61,7 @@ My research combines geospatial machine learning, computer vision and data-centr
 
 ## Leadership & Service
 
-Alongside research leadership, I contribute to scientific advice on AI and to the African AI research community. I am interested in how scientific evidence can support inclusive public decision-making.
+Alongside leading AI projects, I contribute to scientific advice on AI and to the African AI community. I am interested in how scientific evidence can support inclusive public decision-making.
 
 <div class="profile-columns" markdown="1">
 <div markdown="1">
@@ -76,7 +76,7 @@ Alongside research leadership, I contribute to scientific advice on AI and to th
 </div>
 <div markdown="1">
 
-### Research community and service
+### Community and service
 
 I contribute to **Deep Learning Indaba** and **Data Science Africa** through program committees, keynote talks, workshop organization, and co-chairing workshops and publications. I am a **co-founder of GeoAI Africa**, focused on geospatial AI applications addressing African challenges.
 
@@ -144,6 +144,6 @@ Before Microsoft, I was a **Staff Research Scientist at IBM Research Africa**, l
 
 ## Contact {#get-in-touch}
 
-For research collaborations, speaking invitations or media enquiries, please connect through [LinkedIn](https://www.linkedin.com/in/girmaw-abebe-tadesse/) or my [Microsoft Research profile](https://www.microsoft.com/en-us/research/people/gtadesse/).
+For collaborations, speaking invitations or media enquiries, please connect through [LinkedIn](https://www.linkedin.com/in/girmaw-abebe-tadesse/) or my [Microsoft Research profile](https://www.microsoft.com/en-us/research/people/gtadesse/).
 
 </section>
