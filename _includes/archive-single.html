@@ -60,5 +60,9 @@
       <p>{{ post.citation }}</p>
     {% endif %}
 
+    {% if post.scholarurl or post.codeurl %}
+      <p>{% if post.scholarurl %}<a href="{{ post.scholarurl | escape }}">Google Scholar</a>{% endif %}{% if post.codeurl %}{% if post.scholarurl %} | {% endif %}<a href="{{ post.codeurl | escape }}">Code</a>{% endif %}</p>
+    {% endif %}
+
   </article>
 </div>

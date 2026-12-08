@@ -18,7 +18,7 @@ redirect_from:
     <p>I am a <strong>Principal Research Scientist and Manager</strong> at <a href="https://www.microsoft.com/en-us/research/group/ai-for-good-research-lab/">Microsoft AI for Good Lab</a>. I lead research on AI for agriculture, food security, public health and environmental sustainability.</p>
     <p>I work with governments, academic researchers and nonprofit partners to develop and evaluate AI tools for practical decisions. My work has a particular focus on Africa and the Global South, and on the data, institutions and local expertise needed to put research into use.</p>
     <ul class="profile-links" aria-label="Research and professional profiles">
-      <li><a href="https://www.microsoft.com/en-us/research/people/gtadesse/"><svg class="profile-logo" viewBox="0 0 23 23" aria-hidden="true" focusable="false"><path fill="#f25022" d="M0 0h11v11H0z"/><path fill="#7fba00" d="M12 0h11v11H12z"/><path fill="#00a4ef" d="M0 12h11v11H0z"/><path fill="#ffb900" d="M12 12h11v11H12z"/></svg>Microsoft Research</a></li>
+      <li><a href="https://www.microsoft.com/en-us/research/people/gtadesse/"><svg class="profile-logo profile-logo--microsoft" viewBox="0 0 23 23" aria-hidden="true" focusable="false"><path fill="#f25022" d="M0 0h11v11H0z"/><path fill="#7fba00" d="M12 0h11v11H12z"/><path fill="#00a4ef" d="M0 12h11v11H0z"/><path fill="#ffb900" d="M12 12h11v11H12z"/></svg>Microsoft Research</a></li>
       <li><a href="https://scholar.google.com/citations?user=ZWfuPHUAAAAJ&amp;hl=en"><i class="ai ai-google-scholar profile-logo profile-logo--scholar" aria-hidden="true"></i>Google Scholar</a></li>
       <li><a href="https://www.linkedin.com/in/girmaw-abebe-tadesse/"><i class="fab fa-linkedin profile-logo profile-logo--linkedin" aria-hidden="true"></i>LinkedIn</a></li>
     </ul>
@@ -61,6 +61,7 @@ My research combines geospatial machine learning, computer vision and data-centr
     <h2>Selected publications</h2>
     <a href="{{ site.baseurl }}/publications/">Browse publications</a>
   </div>
+  <p class="profile-note"><strong>For my up-to-date publication list, visit <a href="https://scholar.google.com/citations?user=ZWfuPHUAAAAJ&amp;hl=en&amp;sortby=pubdate">Google Scholar</a>.</strong> The selection below was refreshed from that profile on 8 December 2026.</p>
   {% include selected-publications.html %}
 </section>
 

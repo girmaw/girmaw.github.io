@@ -118,6 +118,12 @@
   text-align: center;
 }
 
+.profile-logo--microsoft {
+  flex-basis: 0.8em;
+  width: 0.8em;
+  height: 0.8em;
+}
+
 .profile-logo--scholar {
   color: #4285f4;
 }
@@ -231,6 +237,16 @@
   font-family: inherit;
   font-size: 0.7rem;
   line-height: 1.5;
+}
+
+.project-figure--compact {
+  margin-bottom: 1rem;
+}
+
+.project-figure--compact img {
+  height: 180px;
+  object-fit: contain;
+  background: #fff;
 }
 
 .profile-publications {

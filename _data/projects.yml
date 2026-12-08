@@ -5,6 +5,14 @@
   approach: "Our team at Microsoft AI for Good Lab works with NASA Harvest and Kenyan partners on a government-owned agricultural information system. ADAPT-Kenya is part of the wider ADAPT-Africa initiative, with national ownership and technical capacity central to its design."
   partners: "Kenya's Ministry of Agriculture and Livestock Development, NASA Harvest, the Kenya Agricultural Data and Information Centre (KADIC), and Microsoft AI for Good Lab, alongside other Kenyan and international partners."
   status: "Partners supported drought-response assessments during Kenya's 2026 long-rains season. Effects on farm yields and losses still need to be established."
+  image: /images/research/adapt-kenya-announcement.png
+  image_width: 1200
+  image_height: 321
+  image_alt: "NASA Harvest announcement headline and introduction describing a satellite-data and AI collaboration for food security, starting in Kenya."
+  image_credit: "NASA Harvest announcement (2026)."
+  image_caption: "Excerpt of NASA Harvest's ADAPT-Kenya announcement (2026), cropped to the headline and introductory paragraph."
+  image_source: "https://www.nasaharvest.org/news/building-scalable-food-security-solutions-with-satellite-data-and-ai"
+  image_source_label: "Source announcement"
   links:
     - label: "Project overview (NASA Harvest)"
       url: "https://www.nasaharvest.org/news/building-scalable-food-security-solutions-with-satellite-data-and-ai"
@@ -22,6 +30,7 @@
   image_width: 1400
   image_height: 833
   image_alt: "Study maps of Kenyan health facilities, satellite-derived productivity and malnutrition, with example time series for two sub-counties."
+  image_credit: "Tadesse et al., PLOS ONE (2025), Figure 1."
   image_caption: "Health and environmental data used in the study, not a live monitoring dashboard. Figure 1, Tadesse et al., PLOS ONE (2025). Resized for display."
   image_source: "https://doi.org/10.1371/journal.pone.0322959.g001"
   image_license: "https://creativecommons.org/licenses/by/4.0/"
@@ -40,6 +49,7 @@
   image_width: 1400
   image_height: 883
   image_alt: "GeoVision Labeler pipeline: satellite imagery is split into patches, a vision-language model describes each patch, and a language model assigns a class."
+  image_credit: "Hacheme et al. (2025), Figure 1."
   image_caption: "GeoVision Labeler pipeline. Figure 1, Hacheme et al. (2025), arXiv:2505.24340. Resized for display."
   image_source: "https://arxiv.org/html/2505.24340v1#S4.F1"
   image_license: "https://creativecommons.org/licenses/by/4.0/"
@@ -56,6 +66,14 @@
   approach: "With Iconem and Planet Labs colleagues, we compared image classifiers and geospatial features using multi-year satellite imagery of 1,943 archaeological sites in Afghanistan. The study examines the importance of spatial masking and model pretraining."
   partners: "Microsoft AI for Good Lab, Iconem and Planet Labs."
   status: "Research published at the WACV 2026 GeoCV workshop, with code available. The study evaluates detection performance rather than measuring reductions in looting."
+  image: /images/research/archaeological-sites.jpg
+  image_width: 1400
+  image_height: 966
+  image_alt: "PlanetScope satellite examples of preserved archaeological sites in the top row and looted sites in the bottom row."
+  image_credit: "Tadesse et al. (2026), Figure 1 (detail)."
+  image_caption: "Preserved (top) and looted (bottom) archaeological sites in PlanetScope imagery. Detail from Figure 1, Tadesse et al. (2026), arXiv:2602.19608. Resized and converted to JPEG."
+  image_source: "https://arxiv.org/html/2602.19608v1#S1.F1"
+  image_license: "https://creativecommons.org/licenses/by/4.0/"
   links:
     - label: "Paper (WACV GeoCV, 2026)"
       url: "https://openaccess.thecvf.com/content/WACV2026W/GeoCV/html/Tadesse_Satellite-Based_Detection_of_Looted_Archaeological_Sites_Using_Machine_Learning_WACVW_2026_paper.html"

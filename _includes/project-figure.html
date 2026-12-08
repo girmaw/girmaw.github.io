@@ -1,0 +1,5 @@
+{% assign project_figure = include.project %}
+<figure class="project-figure{% if include.compact %} project-figure--compact{% endif %}">
+  <a href="{{ site.baseurl }}{{ project_figure.image }}"><img src="{{ site.baseurl }}{{ project_figure.image }}" width="{{ project_figure.image_width }}" height="{{ project_figure.image_height }}" alt="{{ project_figure.image_alt | escape }}" loading="lazy" decoding="async"></a>
+  <figcaption>{% if include.compact %}{{ project_figure.image_credit | escape }}{% else %}{{ project_figure.image_caption | escape }}{% endif %} <a href="{{ project_figure.image_source | escape }}">{{ project_figure.image_source_label | default: "Source figure" | escape }}</a>{% if project_figure.image_license %}, <a href="{{ project_figure.image_license }}">CC BY 4.0</a>{% endif %}.{% unless include.compact %} Open the image for a larger view.{% endunless %}</figcaption>
+</figure>

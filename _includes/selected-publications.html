@@ -3,7 +3,7 @@
   {% for paper in selected_publications %}
   <li>
     <h3><a href="{{ paper.paperurl | escape }}">{{ paper.title | escape }}</a></h3>
-    <p class="profile-publications__meta">{{ paper.selected_authors | escape }} | {{ paper.venue | escape }} | {{ paper.date | date: "%Y" }}{% if paper.codeurl %} | <a href="{{ paper.codeurl | escape }}">Code</a>{% endif %}</p>
+    <p class="profile-publications__meta">{{ paper.selected_authors | escape }} | {{ paper.venue | escape }} | {{ paper.date | date: "%Y" }}{% if paper.scholarurl %} | <a href="{{ paper.scholarurl | escape }}">Google Scholar</a>{% endif %}{% if paper.codeurl %} | <a href="{{ paper.codeurl | escape }}">Code</a>{% endif %}</p>
     <p class="profile-publications__summary">{{ paper.selected_summary | escape }}</p>
   </li>
   {% endfor %}
