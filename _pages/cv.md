@@ -20,7 +20,7 @@ Education
 Work Experience
 ======
 * **2023 – Present: Principal Research Science Manager**
-  * Microsoft AI for Good Research Lab, Nairobi, Kenya
+  * Microsoft AI for Good Lab, Nairobi, Kenya
   * Leading a team developing AI solutions for agriculture, healthcare, biodiversity, and environmental sustainability
   * Research areas: Geospatial ML, trustworthy AI, computer vision, deep learning
 
@@ -64,14 +64,16 @@ Selected Awards
 
 Professional Service
 ======
-* Executive Member, IEEE Kenya Section (2022–present)
+* Co-founder, GeoAI Africa, focused on geospatial AI applications addressing African challenges
+* African AI community service through Deep Learning Indaba and Data Science Africa: program committees, keynote talks, workshop organization, and co-chair roles for workshops and publications
+* Former Executive Member, IEEE Kenya Section (2022-2025)
 * Workshops Co-Chair, ICLR 2024
 * Co-Chair, AI for Social Good Track, IJCAI 2024
 * Co-Chair, Green Foundation Models Workshop, ECCV 2024
 * Workshops Co-Chair, Deep Learning Indaba 2023
 * AI Track Co-Chair, IEEE AFRICON 2023
 * Session Chair, IJCAI 2021
-* Reviewer and PC member for top-tier AI journals and conferences
+* Reviewer and program committee member for leading AI conferences; journal reviewer for Nature Machine Intelligence, IEEE TPAMI and JMLR
 
 Publications
 ======

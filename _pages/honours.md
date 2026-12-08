@@ -49,11 +49,14 @@ author_profile: true
 
 ## Professional Service & Leadership
 
-- **IEEE Kenya Section Executive Committee** — Nairobi, Kenya (2022–present)
+I contribute to the African AI community through Deep Learning Indaba and Data Science Africa, with roles in program committees, keynote talks, workshop organization, and co-chairing workshops and publications.
+
+- **Co-founder, GeoAI Africa** - Geospatial AI applications addressing African challenges
+- **Former Executive Member, IEEE Kenya Section** - Nairobi, Kenya (2022-2025)
 - **Workshops Co-Chair** — ICLR 2024, Vienna, Austria
 - **Co-Chair** — AI for Social Good Track, IJCAI 2024
 - **Co-Chair** — Green Foundation Models Workshop, ECCV 2024
 - **Workshops Co-Chair** — Deep Learning Indaba 2023, Accra, Ghana
 - **AI Track Co-Chair** — IEEE AFRICON 2023, Nairobi, Kenya
 - **Session Chair** — Machine Learning (Time-series & Data Streams), IJCAI 2021
-- Reviewer and PC member for top-tier AI journals and conferences
+- Reviewer and program committee member for leading AI conferences; journal reviewer for Nature Machine Intelligence, IEEE TPAMI and JMLR

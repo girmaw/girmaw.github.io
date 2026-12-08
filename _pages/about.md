@@ -8,7 +8,7 @@ redirect_from:
   - /about.html
 ---
 
-I am a **Principal Research Scientist and Manager** at [Microsoft AI for Good Research Lab](https://www.microsoft.com/en-us/research/group/ai-for-good-research-lab/), where I lead a team developing AI solutions for critical global challenges across agriculture, healthcare, biodiversity, and environmental sustainability. My research focuses on geospatial machine learning, trustworthy AI, computer vision, and deep learning — with a particular emphasis on applications that create measurable social impact in underserved communities.
+I am a **Principal Research Scientist and Manager** at [Microsoft AI for Good Lab](https://www.microsoft.com/en-us/research/group/ai-for-good-research-lab/), where I lead a team developing AI solutions for critical global challenges across agriculture, healthcare, biodiversity, and environmental sustainability. My research focuses on geospatial machine learning, trustworthy AI, computer vision, and deep learning — with a particular emphasis on applications that create measurable social impact in underserved communities.
 
 ## Recent Activities
 
@@ -48,5 +48,7 @@ I completed my **PhD at Queen Mary University of London** under the Erasmus Mund
 
 ## Professional Service
 
-I serve as an **Executive Member of IEEE Kenya Section** and as a reviewer and program committee member for multiple top-tier AI journals and conferences. I am passionate about building AI capacity in Africa and fostering collaborations that bridge the gap between cutting-edge AI research and real-world impact.
+I help shape the African AI community through **Deep Learning Indaba** and **Data Science Africa**. My contributions include program committee service, keynote talks, workshop organization, and co-chair roles for workshops and publications. I am also a **co-founder of GeoAI Africa**, which focuses on geospatial AI applications addressing African challenges.
+
+I review for leading AI journals and conferences. My journal reviewing includes *Nature Machine Intelligence*, *IEEE Transactions on Pattern Analysis and Machine Intelligence (TPAMI)* and *Journal of Machine Learning Research (JMLR)*. I served as an **Executive Member of the IEEE Kenya Section from 2022 to 2025**.
 
