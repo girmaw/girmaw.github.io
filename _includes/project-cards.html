@@ -1,0 +1,36 @@
+{% if include.detailed %}
+{% for project in site.data.projects %}
+<section class="project-detail" id="{{ project.id }}" aria-labelledby="{{ project.id }}-title">
+  <p class="profile-eyebrow">{{ project.category | escape }}</p>
+  <h2 id="{{ project.id }}-title">{{ project.title | escape }}</h2>
+  <div class="project-detail__body{% unless project.image %} project-detail__body--text{% endunless %}">
+    <div>
+      <p>{{ project.approach | escape }}</p>
+      <p><strong>Collaborators:</strong> {{ project.partners | escape }}</p>
+      <p><strong>Evidence and status:</strong> {{ project.status | escape }}</p>
+      <ul class="profile-links">
+        {% for link in project.links %}
+        <li><a href="{{ link.url | escape }}">{{ link.label | escape }}</a></li>
+        {% endfor %}
+      </ul>
+    </div>
+    {% if project.image %}
+    <figure class="project-figure">
+      <a href="{{ site.baseurl }}{{ project.image }}"><img src="{{ site.baseurl }}{{ project.image }}" width="{{ project.image_width }}" height="{{ project.image_height }}" alt="{{ project.image_alt | escape }}" loading="lazy" decoding="async"></a>
+      <figcaption>{{ project.image_caption | escape }} <a href="{{ project.image_source | escape }}">Source figure</a>, <a href="{{ project.image_license }}">CC BY 4.0</a>. Open the image for a larger view.</figcaption>
+    </figure>
+    {% endif %}
+  </div>
+</section>
+{% endfor %}
+{% else %}
+<div class="project-grid">
+  {% for project in site.data.projects %}
+  <article class="project-card">
+    <p class="profile-eyebrow">{{ project.category | escape }}</p>
+    <h3><a href="{{ site.baseurl }}/projects/#{{ project.id }}">{{ project.title | escape }}</a></h3>
+    <p class="project-card__summary">{{ project.summary | escape }}</p>
+  </article>
+  {% endfor %}
+</div>
+{% endif %}

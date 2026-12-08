@@ -1,0 +1,63 @@
+- id: adapt-kenya
+  category: Agriculture and food security
+  title: "ADAPT-Kenya / ADAPT-Africa"
+  summary: "Combining satellite observations, field data and AI to support Kenyan institutions with crop monitoring, agricultural statistics and early warning."
+  approach: "Our team at Microsoft AI for Good Lab works with NASA Harvest and Kenyan partners on a government-owned agricultural information system. ADAPT-Kenya is part of the wider ADAPT-Africa initiative, with national ownership and technical capacity central to its design."
+  partners: "Kenya's Ministry of Agriculture and Livestock Development, NASA Harvest, the Kenya Agricultural Data and Information Centre (KADIC), and Microsoft AI for Good Lab, alongside other Kenyan and international partners."
+  status: "Partners supported drought-response assessments during Kenya's 2026 long-rains season. Effects on farm yields and losses still need to be established."
+  links:
+    - label: "Project overview (NASA Harvest)"
+      url: "https://www.nasaharvest.org/news/building-scalable-food-security-solutions-with-satellite-data-and-ai"
+    - label: "My account of the work (Microsoft)"
+      url: "https://news.microsoft.com/source/emea/features/predicting-the-rain-is-not-enough-how-ai-can-help-africas-farmers-and-governments-navigate-climate-uncertainty/"
+
+- id: malnutrition-forecasting
+  category: Public health
+  title: "Forecasting childhood malnutrition"
+  summary: "Using routine health indicators and satellite-derived environmental data to forecast acute childhood malnutrition at sub-county level in Kenya."
+  approach: "We developed and evaluated forecasting models using health-facility records and remotely sensed indicators. In the published study, a gradient boosting model achieved a mean AUC of 0.86 at a six-month forecast horizon, compared with 0.73 for the window-average baseline."
+  partners: "Microsoft AI for Good Lab, the University of Southern California, Amref Health Africa and Kenya's Ministry of Health."
+  status: "Published research, evaluated on held-out historical data. Prospective use and effects on health outcomes require further evaluation."
+  image: /images/research/malnutrition-kenya.png
+  image_width: 1400
+  image_height: 833
+  image_alt: "Study maps of Kenyan health facilities, satellite-derived productivity and malnutrition, with example time series for two sub-counties."
+  image_caption: "Health and environmental data used in the study, not a live monitoring dashboard. Figure 1, Tadesse et al., PLOS ONE (2025). Resized for display."
+  image_source: "https://doi.org/10.1371/journal.pone.0322959.g001"
+  image_license: "https://creativecommons.org/licenses/by/4.0/"
+  links:
+    - label: "Paper (PLOS ONE, 2025)"
+      url: "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0322959"
+
+- id: geovision-labeler
+  category: Open geospatial tools
+  title: "GeoVision Labeler"
+  summary: "An open-source tool that uses vision and language models to classify geospatial images into user-defined categories without task-specific training."
+  approach: "A vision-language model describes each image, and a language model assigns a class from the user's list. We evaluated the approach on SpaceNet v7, UC Merced and RESISC45, including hierarchical classification for related land-cover categories."
+  partners: "Research colleagues at Microsoft AI for Good Lab in Nairobi and Seattle."
+  status: "Open-source research software and a 2025 preprint. The reported results come from benchmark datasets; performance needs assessment in each new setting."
+  image: /images/research/geovision-labeler.png
+  image_width: 1400
+  image_height: 883
+  image_alt: "GeoVision Labeler pipeline: satellite imagery is split into patches, a vision-language model describes each patch, and a language model assigns a class."
+  image_caption: "GeoVision Labeler pipeline. Figure 1, Hacheme et al. (2025), arXiv:2505.24340. Resized for display."
+  image_source: "https://arxiv.org/html/2505.24340v1#S4.F1"
+  image_license: "https://creativecommons.org/licenses/by/4.0/"
+  links:
+    - label: "Paper (arXiv, 2025)"
+      url: "https://arxiv.org/abs/2505.24340"
+    - label: "Code and usage guide"
+      url: "https://github.com/microsoft/geo-vision-labeler"
+
+- id: cultural-heritage
+  category: Cultural heritage
+  title: "Satellite monitoring of archaeological looting"
+  summary: "Evaluating satellite-based machine learning to identify looted archaeological sites and support cultural heritage monitoring."
+  approach: "With Iconem and Planet Labs colleagues, we compared image classifiers and geospatial features using multi-year satellite imagery of 1,943 archaeological sites in Afghanistan. The study examines the importance of spatial masking and model pretraining."
+  partners: "Microsoft AI for Good Lab, Iconem and Planet Labs."
+  status: "Research published at the WACV 2026 GeoCV workshop, with code available. The study evaluates detection performance rather than measuring reductions in looting."
+  links:
+    - label: "Paper (WACV GeoCV, 2026)"
+      url: "https://openaccess.thecvf.com/content/WACV2026W/GeoCV/html/Tadesse_Satellite-Based_Detection_of_Looted_Archaeological_Sites_Using_Machine_Learning_WACVW_2026_paper.html"
+    - label: "Code"
+      url: "https://github.com/microsoft/looted_site_detection"
