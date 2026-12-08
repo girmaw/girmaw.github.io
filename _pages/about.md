@@ -128,7 +128,7 @@ Browse [talks and presentations]({{ site.baseurl }}/talks/), or explore [intervi
 
 <section class="profile-section" id="background" markdown="1">
 
-## Background
+## Background {#career-background}
 
 Before Microsoft, I was a **Staff Research Scientist at IBM Research Africa**, leading projects on trustworthy AI and data-driven public health. Previously, I was a **Postdoctoral Researcher at the University of Oxford**, developing deep learning methods for disease diagnosis with clinical collaborators.
 
@@ -142,7 +142,7 @@ Before Microsoft, I was a **Staff Research Scientist at IBM Research Africa**, l
 
 <section class="profile-contact" id="contact" markdown="1">
 
-## Contact
+## Contact {#get-in-touch}
 
 For research collaborations, speaking invitations or media enquiries, please connect through [LinkedIn](https://www.linkedin.com/in/girmaw-abebe-tadesse/) or my [Microsoft Research profile](https://www.microsoft.com/en-us/research/people/gtadesse/).
 
