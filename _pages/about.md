@@ -18,9 +18,9 @@ redirect_from:
     <p>I am a <strong>Principal Research Scientist and Manager</strong> at <a href="https://www.microsoft.com/en-us/research/group/ai-for-good-research-lab/">Microsoft AI for Good Lab</a>. I lead research on AI for agriculture, food security, public health and environmental sustainability.</p>
     <p>I work with governments, academic researchers and nonprofit partners to develop and evaluate AI tools for practical decisions. My work has a particular focus on Africa and the Global South, and on the data, institutions and local expertise needed to put research into use.</p>
     <ul class="profile-links" aria-label="Research and professional profiles">
-      <li><a href="https://www.microsoft.com/en-us/research/people/gtadesse/">Microsoft Research</a></li>
-      <li><a href="https://scholar.google.com/citations?user=ZWfuPHUAAAAJ&amp;hl=en">Google Scholar</a></li>
-      <li><a href="https://www.linkedin.com/in/girmaw-abebe-tadesse/">LinkedIn</a></li>
+      <li><a href="https://www.microsoft.com/en-us/research/people/gtadesse/"><svg class="profile-logo" viewBox="0 0 23 23" aria-hidden="true" focusable="false"><path fill="#f25022" d="M0 0h11v11H0z"/><path fill="#7fba00" d="M12 0h11v11H12z"/><path fill="#00a4ef" d="M0 12h11v11H0z"/><path fill="#ffb900" d="M12 12h11v11H12z"/></svg>Microsoft Research</a></li>
+      <li><a href="https://scholar.google.com/citations?user=ZWfuPHUAAAAJ&amp;hl=en"><i class="ai ai-google-scholar profile-logo profile-logo--scholar" aria-hidden="true"></i>Google Scholar</a></li>
+      <li><a href="https://www.linkedin.com/in/girmaw-abebe-tadesse/"><i class="fab fa-linkedin profile-logo profile-logo--linkedin" aria-hidden="true"></i>LinkedIn</a></li>
     </ul>
   </div>
   <img class="profile-hero__portrait" src="{{ site.baseurl }}/images/profile-home.jpg" width="640" height="640" alt="Girmaw Abebe Tadesse" fetchpriority="high">

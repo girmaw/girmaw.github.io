@@ -104,6 +104,28 @@
   margin: 0;
 }
 
+.profile-hero .profile-links a {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4em;
+}
+
+.profile-logo {
+  flex: 0 0 1.1em;
+  width: 1.1em;
+  height: 1.1em;
+  line-height: 1.1;
+  text-align: center;
+}
+
+.profile-logo--scholar {
+  color: #4285f4;
+}
+
+.profile-logo--linkedin {
+  color: #0a66c2;
+}
+
 .profile-page .profile-note {
   padding: 1rem 1.25rem;
   background: var(--profile-wash);
