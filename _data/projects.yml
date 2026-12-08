@@ -38,26 +38,26 @@
     - label: "Paper (PLOS ONE, 2025)"
       url: "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0322959"
 
-- id: geovision-labeler
-  category: Open geospatial tools
-  title: "GeoVision Labeler"
-  summary: "An open-source tool that uses vision and language models to classify geospatial images into user-defined categories without task-specific training."
-  approach: "A vision-language model describes each image, and a language model assigns a class from the user's list. We evaluated the approach on SpaceNet v7, UC Merced and RESISC45, including hierarchical classification for related land-cover categories."
-  partners: "Research colleagues at Microsoft AI for Good Lab in Nairobi and Seattle."
-  status: "Open-source research software and a 2025 preprint. The reported results come from benchmark datasets; performance needs assessment in each new setting."
-  image: /images/research/geovision-labeler.png
+- id: geofaham
+  category: Disaster response
+  title: "GeoFaham"
+  summary: "An open-source multi-agent system that combines satellite imagery, maps and spatial data to answer geospatial questions for disaster response."
+  approach: "We coordinate specialist agents for spatial queries, map features, satellite imagery and raster analysis. A central orchestrator plans and checks each workflow, while a shared store holds large geospatial datasets outside the language model's context."
+  partners: "Microsoft AI for Good Lab and Mohamed bin Zayed University of Artificial Intelligence."
+  status: "Open-source research software and a 2026 preprint. Evaluation covers 40 tasks based on 17 disaster records; performance in live response settings needs further assessment."
+  image: /images/research/geofaham.jpg
   image_width: 1400
-  image_height: 883
-  image_alt: "GeoVision Labeler pipeline: satellite imagery is split into patches, a vision-language model describes each patch, and a language model assigns a class."
-  image_credit: "Hacheme et al. (2025), Figure 1."
-  image_caption: "GeoVision Labeler pipeline. Figure 1, Hacheme et al. (2025), arXiv:2505.24340. Resized for display."
-  image_source: "https://arxiv.org/html/2505.24340v1#S4.F1"
+  image_height: 1240
+  image_alt: "GeoFaham interface showing flood extent, schools in flooded areas and nearby hospitals in a multi-step analysis."
+  image_credit: "Danish et al. (2026), Figure 6."
+  image_caption: "Example flood-impact analysis in the GeoFaham interface. Figure 6, Danish et al. (2026), arXiv:2611.04977. Resized and converted to JPEG."
+  image_source: "https://arxiv.org/html/2611.04977v1#A4.F6"
   image_license: "https://creativecommons.org/licenses/by/4.0/"
   links:
-    - label: "Paper (arXiv, 2025)"
-      url: "https://arxiv.org/abs/2505.24340"
-    - label: "Code and usage guide"
-      url: "https://github.com/microsoft/geo-vision-labeler"
+    - label: "Paper (arXiv, 2026)"
+      url: "https://arxiv.org/pdf/2611.04977"
+    - label: "Code and benchmark"
+      url: "https://github.com/microsoft/GeoFaham"
 
 - id: cultural-heritage
   category: Cultural heritage
