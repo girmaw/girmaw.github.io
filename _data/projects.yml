@@ -1,18 +1,18 @@
 - id: adapt-kenya
   category: Agriculture and food security
-  title: "ADAPT-Kenya / ADAPT-Africa"
+  title: "ADAPT-Africa"
   summary: "Combining satellite observations, field data and AI to support Kenyan institutions with crop monitoring, agricultural statistics and early warning."
   approach: "Our team at Microsoft AI for Good Lab works with NASA Harvest and Kenyan partners on a government-owned agricultural information system. ADAPT-Kenya is part of the wider ADAPT-Africa initiative, with national ownership and technical capacity central to its design."
   partners: "Kenya's Ministry of Agriculture and Livestock Development, NASA Harvest, the Kenya Agricultural Data and Information Centre (KADIC), and Microsoft AI for Good Lab, alongside other Kenyan and international partners."
   status: "Partners supported drought-response assessments during Kenya's 2026 long-rains season. Effects on farm yields and losses still need to be established."
-  image: /images/research/adapt-kenya-announcement.png
-  image_width: 1200
-  image_height: 321
-  image_alt: "NASA Harvest announcement headline and introduction describing a satellite-data and AI collaboration for food security, starting in Kenya."
-  image_credit: "NASA Harvest announcement (2026)."
-  image_caption: "Excerpt of NASA Harvest's ADAPT-Kenya announcement (2026), cropped to the headline and introductory paragraph."
-  image_source: "https://www.nasaharvest.org/news/building-scalable-food-security-solutions-with-satellite-data-and-ai"
-  image_source_label: "Source announcement"
+  image: /images/research/adapt-africa-launch.jpg
+  image_width: 700
+  image_height: 467
+  image_alt: "Partners from participating institutions gathered at the ADAPT-Kenya launch, the Kenya component of ADAPT-Africa."
+  image_credit: "Photo provided by Mary Mitkish, NASA Harvest."
+  image_caption: "Partners gathered to formally establish ADAPT-Kenya, the Kenya component of ADAPT-Africa. Photo provided by Mary Mitkish, NASA Harvest; published by the University of Maryland on 10 September 2026."
+  image_source: "https://bsos.umd.edu/featured-content/umd-researchers-are-helping-kenya-create-its-own-agricultural-data-infrastructure"
+  image_source_label: "Source article (UMD)"
   links:
     - label: "Project overview (NASA Harvest)"
       url: "https://www.nasaharvest.org/news/building-scalable-food-security-solutions-with-satellite-data-and-ai"

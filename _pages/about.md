@@ -12,10 +12,9 @@ redirect_from:
 
 <section class="profile-hero" aria-labelledby="profile-name">
   <div>
-    <p class="profile-eyebrow">Microsoft AI for Good Lab | Nairobi, Kenya</p>
     <h1 id="profile-name">Girmaw Abebe Tadesse</h1>
     <p class="profile-tagline">Connecting AI research with public decision-making.</p>
-    <p>I am a <strong>Principal Research Scientist and Manager</strong> at <a href="https://www.microsoft.com/en-us/research/group/ai-for-good-research-lab/">Microsoft AI for Good Lab</a>. I lead research on AI for agriculture, food security, public health and environmental sustainability.</p>
+    <p>I am a <strong>Principal Research Scientist and Manager</strong> at <a href="https://www.microsoft.com/en-us/research/group/ai-for-good-research-lab/">Microsoft AI for Good Lab</a>, based in Nairobi, Kenya. I lead research on AI for agriculture, food security, public health and environmental sustainability.</p>
     <p>I work with governments, academic researchers and nonprofit partners to develop and evaluate AI tools for practical decisions. My work has a particular focus on Africa and the Global South, and on the data, institutions and local expertise needed to put research into use.</p>
     <ul class="profile-links" aria-label="Research and professional profiles">
       <li><a href="https://www.microsoft.com/en-us/research/people/gtadesse/"><svg class="profile-logo profile-logo--microsoft" viewBox="0 0 23 23" aria-hidden="true" focusable="false"><path fill="#f25022" d="M0 0h11v11H0z"/><path fill="#7fba00" d="M12 0h11v11H12z"/><path fill="#00a4ef" d="M0 12h11v11H0z"/><path fill="#ffb900" d="M12 12h11v11H12z"/></svg>Microsoft Research</a></li>
@@ -26,7 +25,7 @@ redirect_from:
   <img class="profile-hero__portrait" src="{{ site.baseurl }}/images/profile-home.jpg" width="640" height="640" alt="Girmaw Abebe Tadesse" fetchpriority="high">
 </section>
 
-<p class="profile-note">I also serve, in a personal capacity, on the <a href="https://www.un.org/independent-international-scientific-panel-ai/en/panel-members">UN Independent International Scientific Panel on Artificial Intelligence</a>. <a href="#professional-service">Leadership and service</a></p>
+<p class="profile-panel"><img class="profile-logo--un" src="{{ site.baseurl }}/images/un-logo.svg" width="402" height="127" alt="" decoding="async"> I also serve, in a personal capacity, on the <a href="https://www.un.org/independent-international-scientific-panel-ai/en/panel-members">UN Independent International Scientific Panel on Artificial Intelligence</a>. <a href="#professional-service">Leadership and service</a></p>
 
 <nav class="profile-sections" aria-label="On this page">
   <ul>

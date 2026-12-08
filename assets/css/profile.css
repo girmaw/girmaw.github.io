@@ -132,6 +132,14 @@
   color: #0a66c2;
 }
 
+.profile-logo--un {
+  display: inline-block;
+  width: 4.5em;
+  height: auto;
+  margin-right: 0.45em;
+  vertical-align: middle;
+}
+
 .profile-page .profile-note {
   padding: 1rem 1.25rem;
   background: var(--profile-wash);
