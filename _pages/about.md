@@ -144,6 +144,6 @@ Before Microsoft, I was a **Staff Research Scientist at IBM Research Africa**, l
 
 ## Contact {#get-in-touch}
 
-For collaborations, speaking invitations or media enquiries, please connect through [LinkedIn](https://www.linkedin.com/in/girmaw-abebe-tadesse/) or my [Microsoft Research profile](https://www.microsoft.com/en-us/research/people/gtadesse/).
+For collaborations, speaking invitations or media enquiries, please connect through [LinkedIn](https://www.linkedin.com/in/girmaw-abebe-tadesse/).
 
 </section>
